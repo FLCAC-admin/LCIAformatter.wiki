@@ -10,7 +10,7 @@ The 64-bit version is required for use of the pyarrow dependency.
 ## **Installation of python module and dependencies**
 
 Install a release directly from github using pip. From a command line interface, run:
-> pip install git+https://github.com/USEPA/LCIAfomatter.git@v0.1-alpha#egg=LCIAformatter
+> pip install git+https://github.com/USEPA/LCIAformatter.git@v0.1-alpha#egg=LCIAformatter
 
 where you can replace 'v0.1-alpha' with the version you wish to use under
  [Releases](https://github.com/USEPA/LCIAformatter/releases).
