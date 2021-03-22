@@ -6,9 +6,9 @@
 
 To install the `lciafmt` package, see [Install](Install).
 
-Find information on how to [contribute to lciafmt](Contributing).
-
 For examples for use of the `lciafmt` package, see [Using-lciafmt](Using-lciafmt).
+
+Find information on how to [contribute to lciafmt](Contributing).
 
 For developers wishing to contribute to the LCIAformatter, see Contributing and
 [Install for Developers](Install-for-Developers).
