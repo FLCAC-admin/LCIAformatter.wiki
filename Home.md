@@ -10,5 +10,6 @@ For examples for use of the `lciafmt` package, see [Using-lciafmt](Using-lciafmt
 
 Find information on how to [contribute to lciafmt](Contributing).
 
-For developers wishing to contribute to the LCIAformatter, see Contributing and
-[Install for Developers](Install-for-Developers).
+For developers wishing to contribute to the LCIA formatter, see [Install for Developers](Install-for-Developers).
+
+See [People](People) for a list of creators and maintainers of the project.
