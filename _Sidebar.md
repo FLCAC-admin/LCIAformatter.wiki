@@ -5,6 +5,7 @@
 [Contributing](Contributing) \
 [Using LCIAfmt](Using-lciafmt) \
 [Inventory Methods](Inventory-Methods) \
+[Data Storage](Data-Storage) \
 [People](People) \
 [LCA Tool Ecosystem](LCA-Tool-Ecosystem) \
 [Suggested Citation](Suggested-citation)
