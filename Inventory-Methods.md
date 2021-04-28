@@ -6,8 +6,10 @@ Inventory methods are created in the [Federal LCA Commons Elementary Flow List](
 - Freshwater consumption
 - Total water consumption
 - Land use
-- Mineral resource use (pending)
+- Mineral resource use (source: USGS)
 - Primary energy use
+- Renewable energy use
+- Nonrenewable energy use
 - Hazardous air pollutant emissions (source: [EPA](https://www.epa.gov/haps/initial-list-hazardous-air-pollutants-modifications))
 - Pesticide emissions (source: USDA Chemical Use Survey)
 
