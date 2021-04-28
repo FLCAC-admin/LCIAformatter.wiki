@@ -1,0 +1,1 @@
+Young, Ben, Michael Srocka, Wesley Ingwersen, Ben Morelli, Sarah Cashman, and Andrew Henderson. (2021). "LCIA formatter." Journal of Open Source Software. https://github.com/USEPA/LCIAformatter. 
