@@ -1,3 +1,6 @@
+## Complete Examples for LCIA Methods
+LCIA Methods as generated for the [Federal LCA Commons](https://www.lcacommons.gov/lcia-methods-without-flows) can be generated using the scripts in the [examples folder](https://github.com/USEPA/LCIAformatter/tree/master/examples).
+
 ### Loading method data
 A data frame with the data of a method can be loaded with the
 `get_method(<method ID>)` function
