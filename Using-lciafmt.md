@@ -86,6 +86,17 @@ Additionally, the `map_flows` function accepts the following optional parameters
 * `preserve_unmapped`: a Boolean value that indicates whether the unmapped flows
   should be preserved in the resulting data frame.
 
+### Generating custom endpoint methods
+
+Midpoint or endpoint indicators can be converted to custom endpoint or valuation methods based on user supplied data. For example, an indicator that tracks ecosystem impacts in species-years can be converted to a valuation. The input data for this conversion must be provided within the [data subfolder](https://github.com/USEPA/LCIAformatter/blob/master/lciafmt/data) as a csv file and in the format specified in the endpoint [format specs](https://github.com/USEPA/LCIAformatter/blob/master/format%20specs/Endpoints.md).
+```python
+import lciafmt
+
+valuation_method = lciafmt.generate_endpoints(file = 'file_name', name = 'My Valuation Method')
+```
+
+The optional parameter `matching_fields` can be used to indicate whether the new method should be converted and aggregated for each 'Indicator' (default) or each listed 'Indicator unit'. An example using 'Indicator unit' is shown for the [Weidema Valuation method](https://github.com/USEPA/LCIAformatter/blob/master/examples/valuation.py) ([Weidema 2009](https://doi.org/10.1016/j.ecolecon.2008.01.019)).
+
 
 ### Data export
 The method data are stored in a standard
