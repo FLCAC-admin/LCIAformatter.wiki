@@ -48,19 +48,9 @@ lciafmt.supported_methods()
 
 ### Apply flow mappings
 The flow mappings defined in the
-[Fed.LCA.Commons](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List)
-can be directly applied on a data frame with method data:
-
-```python
-import lciafmt
-
-traci = lciafmt.get_method(lciafmt.Method.TRACI)
-traci_mapped = lciafmt.map_flows(traci)
-```
-
-This will apply the mapping to the default Fed.LCA.Commons flow list and produce
-a new data frame with mapped flows. A specific source system can be selected via
-the `system` parameter:
+[fedelemflowlist](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/tree/master/fedelemflowlist/flowmapping)
+can be directly applied on a data frame to generate a new data frame with mapped flows. A specific source system can be selected via
+the `system` parameter. The system parameter must match a specific [mapping file](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/tree/master/fedelemflowlist/flowmapping) available in fedelemflowlist :
 
 ```python
 import lciafmt
@@ -81,10 +71,11 @@ lciafmt.supported_mapping_systems()
 Additionally, the `map_flows` function accepts the following optional parameters:
 
 * `mapping`: a data frame in the
-  [Fed.LCA.Commons flow list mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md)
-  that contains the mapping that should be applied
+  [fedelemflowlist mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md)
+  that contains the mapping that should be applied. Used instead of specifying `system`
 * `preserve_unmapped`: a Boolean value that indicates whether the unmapped flows
   should be preserved in the resulting data frame.
+* `case_insensitive`: a Boolean value that indicates if mapping should be case insensitive (True) or by default case sensitive (False)
 
 ### Generating custom endpoint methods
 
