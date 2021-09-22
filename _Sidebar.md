@@ -7,6 +7,6 @@
 [Inventory Methods](Inventory-Methods) \
 [Support](Support) \
 [Data Storage](Data-Storage) \
-[People](People) \
+[Acknowledgements](Acknowledgements) \
 [LCA Tool Ecosystem](LCA-Tool-Ecosystem) \
 [Suggested Citation](Suggested-citation)
