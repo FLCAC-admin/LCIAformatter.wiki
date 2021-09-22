@@ -12,4 +12,4 @@ Find information on how to [contribute to lciafmt](Contributing).
 
 For developers wishing to contribute to the LCIA formatter, see [Install for Developers](Install-for-Developers).
 
-See [People](People) for a list of creators and maintainers of the project.
+See [Acknowledgements](Acknowledgements) for a list of creators and maintainers of the project.
