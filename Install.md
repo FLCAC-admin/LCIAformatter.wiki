@@ -1,6 +1,6 @@
 ###  **Prerequisites**
 
-1. **Python 3.6.5 or greater, 64-bit version** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
+1. **Python 3.7 or greater, 64-bit version** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
 The 64-bit version is required for use of the pyarrow dependency.
 2. **pip**. Included as a default option with Python installation.
 3. [fedelemflowlist](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List) Python 3 module.
